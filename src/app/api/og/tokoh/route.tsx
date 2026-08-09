@@ -99,7 +99,7 @@ export async function GET(request: Request) {
               {character.eventIds.length} kisah dalam Sirah Nabawiyah
             </div>
             <div style={{ fontSize: 13, color: '#8B8070', letterSpacing: '0.1em' }}>
-              jejakcahaya.id
+              jejakcahaya.nauka.id
             </div>
           </div>
         </div>

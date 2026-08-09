@@ -4,7 +4,7 @@ import { journeys, getEventsByJourney } from '@/data/content';
 import FasePageShell from './FasePageShell';
 import JourneyFeed from '@/components/jejak/JourneyFeed';
 
-const BASE_URL = 'https://jejakcahaya.my.id';
+const BASE_URL = 'https://jejakcahaya.nauka.id';
 
 interface FasePageProps {
   params: Promise<{ id: string }>;

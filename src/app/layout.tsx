@@ -25,7 +25,7 @@ const lora = Lora({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://jejakcahaya.my.id"),
+  metadataBase: new URL("https://jejakcahaya.nauka.id"),
   title: {
     default: "Jejak Cahaya — Platform Pengetahuan Islam",
     template: "%s — Jejak Cahaya",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   description:
     "Jejak Cahaya — perpustakaan digital kisah Islam. Menelusuri kehidupan Rasulullah ﷺ dari dunia sebelum Islam hingga cahaya yang menyeluruh. Sirah nabawiyah lengkap dengan referensi.",
   applicationName: "Jejak Cahaya",
-  authors: [{ name: "Jejak Cahaya", url: "https://jejakcahaya.my.id" }],
+  authors: [{ name: "Jejak Cahaya", url: "https://jejakcahaya.nauka.id" }],
   creator: "Jejak Cahaya",
   publisher: "Jejak Cahaya",
   keywords: [
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   ],
   category: "education",
   alternates: {
-    canonical: "https://jejakcahaya.my.id",
+    canonical: "https://jejakcahaya.nauka.id",
   },
   icons: {
     icon: [
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     description:
       "Menelusuri kehidupan Rasulullah ﷺ dari dunia sebelum Islam hingga cahaya yang menyeluruh. Sirah nabawiyah lengkap dengan referensi.",
     type: "website",
-    url: "https://jejakcahaya.my.id",
+    url: "https://jejakcahaya.nauka.id",
     siteName: "Jejak Cahaya",
     locale: "id_ID",
     images: [
@@ -139,19 +139,19 @@ export default function RootLayout({
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": "https://jejakcahaya.my.id/#website",
-    url: "https://jejakcahaya.my.id",
+    "@id": "https://jejakcahaya.nauka.id/#website",
+    url: "https://jejakcahaya.nauka.id",
     name: "Jejak Cahaya",
     description: "Perpustakaan Digital Kisah Islam — menelusuri kehidupan Rasulullah ﷺ",
     inLanguage: "id-ID",
     publisher: {
-      "@id": "https://jejakcahaya.my.id/#organization",
+      "@id": "https://jejakcahaya.nauka.id/#organization",
     },
     potentialAction: {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: "https://jejakcahaya.my.id/cari?q={search_term_string}",
+        urlTemplate: "https://jejakcahaya.nauka.id/cari?q={search_term_string}",
       },
       "query-input": "required name=search_term_string",
     },
@@ -160,12 +160,12 @@ export default function RootLayout({
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "@id": "https://jejakcahaya.my.id/#organization",
+    "@id": "https://jejakcahaya.nauka.id/#organization",
     name: "Jejak Cahaya",
-    url: "https://jejakcahaya.my.id",
+    url: "https://jejakcahaya.nauka.id",
     logo: {
       "@type": "ImageObject",
-      url: "https://jejakcahaya.my.id/icon-512.png",
+      url: "https://jejakcahaya.nauka.id/icon-512.png",
       width: 512,
       height: 512,
     },
