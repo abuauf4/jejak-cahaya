@@ -12,7 +12,7 @@ import {
 import StoryContent from '@/components/jejak/StoryContent';
 import BabPageShell from './BabPageShell';
 
-const BASE_URL = 'https://jejakcahaya.nauka.id';
+const BASE_URL = 'https://pustaka.nauka.id';
 
 interface BabPageProps {
   params: Promise<{ id: string }>;

@@ -159,7 +159,7 @@ export async function GET(request: Request) {
               }}
             >
               <div style={{ fontSize: 13, color: '#8B8070', letterSpacing: '0.1em' }}>
-                jejakcahaya.nauka.id
+                pustaka.nauka.id
               </div>
             </div>
           </div>

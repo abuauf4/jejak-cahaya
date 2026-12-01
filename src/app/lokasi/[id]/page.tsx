@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { locations, getEventsByJourney, getJourneysByCollection, getActiveCollection } from '@/data/content';
 import LocationDetailPage from './LocationDetailPage';
 
-const BASE_URL = 'https://jejakcahaya.nauka.id';
+const BASE_URL = 'https://pustaka.nauka.id';
 
 interface LokasiDetailProps {
   params: Promise<{ id: string }>;

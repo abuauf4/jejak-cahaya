@@ -53,5 +53,5 @@ Disallow: /api/
 Disallow: /_next/
 
 # ── Sitemap ──
-Sitemap: https://jejakcahaya.nauka.id/sitemap.xml
-Host: https://jejakcahaya.nauka.id
+Sitemap: https://pustaka.nauka.id/sitemap.xml
+Host: https://pustaka.nauka.id
